@@ -14,11 +14,15 @@ Esta aplicación ha sido diseñada optimizando el flujo de trabajo de los equipo
 
 <img width="713" height="368" alt="imagen" src="https://github.com/user-attachments/assets/dd314015-91d9-4980-889e-05737defe9c0" />
 
+
 <img width="572" height="512" alt="imagen" src="https://github.com/user-attachments/assets/721ffc60-9403-4900-88d6-d3fbc9e2570e" />
+
 
 <img width="543" height="317" alt="imagen" src="https://github.com/user-attachments/assets/f5ecf035-8237-4064-a612-c61a4b609bff" />
 
+
 <img width="445" height="468" alt="imagen" src="https://github.com/user-attachments/assets/6352a798-3728-4613-9e0e-e51cbcf2afc4" />
+
 
 En la configuración del prefijo, utilizaremos "A" para los Anversos (orden creciente) y "R" para los Reversos. De esta forma, los reversos se generarán desde el último folio hasta el primero, permitiendo que el programa los intercale correctamente con sus anversos correspondientes.
 ✨ Características Principales
