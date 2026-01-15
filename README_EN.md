@@ -12,7 +12,16 @@ File Preparation (Use Case: Brother Multi-function Printers)
 
 The application workflow is optimized for Brother devices. Here is how to configure the JPG generation:
 
-[Insert configuration images here]
+<img width="713" height="368" alt="imagen" src="https://github.com/user-attachments/assets/dd314015-91d9-4980-889e-05737defe9c0" />
+
+
+<img width="572" height="512" alt="imagen" src="https://github.com/user-attachments/assets/721ffc60-9403-4900-88d6-d3fbc9e2570e" />
+
+
+<img width="543" height="317" alt="imagen" src="https://github.com/user-attachments/assets/f5ecf035-8237-4064-a612-c61a4b609bff" />
+
+
+<img width="445" height="468" alt="imagen" src="https://github.com/user-attachments/assets/6352a798-3728-4613-9e0e-e51cbcf2afc4" />
 
 By setting the prefix to "A" for Fronts and "R" for Backs, the scanner generates the reverse pages from the last sheet to the first. The program then shuffles them perfectly with the front pages.
 ✨ Key Features
