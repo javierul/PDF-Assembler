@@ -1,11 +1,11 @@
 PDF Assembler v1.0 📄⚖️
 
 PDF Assembler es una solución de escritorio diseñada para la digitalización, alineación y procesamiento por lotes de documentos y libros impresos. 
-Desarrollado bajo la premisa de la eficiencia y la preservación digital, este software automatiza el flujo de trabajo desde el escaneo bruto hasta la creación de archivos PDF/A con OCR de alta precisión.
+Desarrollado bajo la premisa de la eficiencia y la preservación digital, este software automatiza el flujo de trabajo desde la preparacion de imagenes escaneadas hasta la creación de archivos PDF/A con OCR de alta precisión.
 
 ✨ Características Principales
 
-    Alineación Geométrica Inteligente (v11.0): Algoritmo basado en el análisis de masa de texto y transformadas de Hough para corregir desviaciones en documentos escaneados a altas resoluciones (hasta 1200 DPI).
+    Alineación Geométrica Inteligente (v1.0): Algoritmo basado en el análisis de masa de texto y transformadas de Hough para corregir desviaciones en documentos escaneados a altas resoluciones (hasta 1200 DPI).
 
     Procesado Modular: Panel de control intuitivo que permite activar o desactivar funciones de deskew, limpieza de fondo, mejora de contraste y binarización.
 
@@ -16,6 +16,7 @@ Desarrollado bajo la premisa de la eficiencia y la preservación digital, este s
     Gestión de Rutas: Integración total con las variables de entorno de Windows, organizando los proyectos en carpetas dedicadas dentro de los documentos del usuario.
 
 🚀 Instalación y Uso
+
 Requisitos del Sistema
 
     Windows 10 o superior.
@@ -24,11 +25,10 @@ Requisitos del Sistema
 
 Instalación
 
-    Descarga el instalador PDF_Assembler_v1.0_Setup.exe desde la sección de Releases.
+    Descarga los archivos PDF assembler.py e install.bat y ejecutar el install.bat
 
-    Ejecuta el instalador con privilegios de administrador.
-
-    El asistente configurará automáticamente el entorno y las dependencias necesarias.
+    El asistente install.bat creara las carpetas de forma automatizada configurara el sistema e instalara las dependencias necesarias.
+    
 
 Modo Comandos (CLI)
 
