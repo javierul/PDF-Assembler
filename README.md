@@ -2,6 +2,7 @@ PDF Assembler v1.0 📄⚖️
 
 PDF Assembler es una solución de escritorio diseñada para la digitalización, alineación y procesamiento por lotes de documentos y libros impresos. 
 Desarrollado bajo la premisa de la eficiencia y la preservación digital, este software automatiza el flujo de trabajo desde el escaneo bruto hasta la creación de archivos PDF/A con OCR de alta precisión.
+
 ✨ Características Principales
 
     Alineación Geométrica Inteligente (v11.0): Algoritmo basado en el análisis de masa de texto y transformadas de Hough para corregir desviaciones en documentos escaneados a altas resoluciones (hasta 1200 DPI).
